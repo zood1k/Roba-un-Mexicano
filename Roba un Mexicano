@@ -1,0 +1,10 @@
+local startTime = os.clock()
+
+for i = 1, 100 do
+    if os.clock() - startTime >= 5 then
+        break
+    end
+    
+    game:GetService("ReplicatedStorage")["Remotes"]["rebirth"]:FireServer()
+    task.wait(0.05)
+end
